@@ -4,14 +4,14 @@
     <title>CDSCO - cdscoDrugs (auto)</title>
     <link>https://cdscoonline.gov.in/CDSCO/cdscoDrugs</link>
     <description>Automated RSS for CDSCO cdscoDrugs page (generated).</description>
-    <lastBuildDate>Sun, 13 Dec 2026 07:53:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:22:33 +0000</lastBuildDate>
     <language>en-IN</language>
     <item>
       <title>RSS Feed Update Failed</title>
       <link>https://cdscoonline.gov.in/CDSCO/cdscoDrugs</link>
-      <description>Unable to fetch updates from CDSCO website. Error: HTTPSConnectionPool(host=&apos;cdscoonline.gov.in&apos;, port=443): Max retries exceeded with url: /CDSCO/cdscoDrugs (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host=&apos;cdscoonline.gov.in&apos;, port=443) at 0x78c7fbc5a610&gt;, &apos;Connection to cdscoonline.gov.in timed out. (connect timeout=120)&apos;))</description>
-      <pubDate>Sun, 13 Dec 2026 07:53:45 +0000</pubDate>
-      <guid isPermaLink="false">error-20261213075345</guid>
+      <description>Unable to fetch updates from CDSCO website. Error: HTTPSConnectionPool(host=&apos;cdscoonline.gov.in&apos;, port=443): Max retries exceeded with url: /CDSCO/cdscoDrugs (Caused by ConnectTimeoutError(&lt;HTTPSConnection(host=&apos;cdscoonline.gov.in&apos;, port=443) at 0x792807266510&gt;, &apos;Connection to cdscoonline.gov.in timed out. (connect timeout=120)&apos;))</description>
+      <pubDate>Sun, 13 Dec 2026 23:22:33 +0000</pubDate>
+      <guid isPermaLink="false">error-20261213232233</guid>
     </item>
   </channel>
 </rss>
